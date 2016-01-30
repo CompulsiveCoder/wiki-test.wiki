@@ -1,5 +1,5 @@
 # Test Wiki
 
-# Introduction
+## Introduction
 
 Welcome to the test wiki!
